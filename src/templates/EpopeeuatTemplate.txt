@@ -1,0 +1,49 @@
+
+1. Objectif du guide
+Ce document a pour objectif de vous présenter la démarche à suivre concernant la Recette UAT de la fonctionnalité 
+{{FEATURE_NAME}}
+
+2. Rappel des critères d’acceptation typiques en UAT
+Avant d’entrer dans le détail des scénarios, voici les principaux critères d’acceptation que l’on évalue généralement lors d’une UAT :
+
+- Fonctionnalités et exigences métier
+Conformité aux spécifications et exigences fonctionnelles / Exhaustivité des fonctionnalités attendues / Exactitude des règles métier (calcul, traitement, etc.) / Respect des workflows définis.
+- Ergonomie et expérience utilisateur (UX)
+Facilité d’utilisation et clarté de la navigation / Cohérence et lisibilité de l’interface / Accès rapide aux informations essentielles / Respect des contraintes d’accessibilité.
+- Performances et temps de réponse
+Rapidité d’affichage ou de traitement / Stabilité sous charge / Absence de ralentissements anormaux.
+- Sécurité et confidentialité
+Respect de la gestion des rôles et permissions / Protection des données sensibles (chiffrement, HTTPS, etc..) / Accès refusé aux utilisateurs non autorisés / Traçabilité des actions importantes (logs).
+- Fiabilité et robustesse
+Gestion appropriée des erreurs et exceptions / Tolérance aux pannes / Intégrité des données.
+- Conformité réglementaire et légale
+Respect des législations applicables (RGPD, etc.) / Mentions légales et CGU/CGV à jour.
+- Documentation et support
+Guides et manuels utilisateurs à jour / Procédures de support définies.
+- Tests de régression et compatibilité
+Vérification de non régression / Compatibilité avec les navigateurs/supports prévus.
+- Critères de validation et livrables
+Taux de réussite global / Correction des anomalies bloquantes / Accord formel (signature recette, GO/NO GO) des Key Users.
+
+3. Périmètre de la recette UAT
+{{FEATURE_NAME}}
+
+3.1 Description fonctionnelle 
+{{GPT_DESCRIPTION}}
+
+Règles métier clés :
+{{GPT_REGLES}}
+
+4. Scénarios de validation UAT
+{{GPT_SCENARIOS}}
+
+5. Tableau de synthèse finale (GO / NO GO)
+{{GPT_TABLEAU}}
+
+6. Conclusion et signature
+{{GPT_CONCLUSION}}
+
+Nom :
+Date : 
+Signature :
+

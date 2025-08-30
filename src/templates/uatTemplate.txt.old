@@ -1,0 +1,47 @@
+
+1. Objectif du guide
+Ce document a pour objectif de vous présenter la démarche à suivre concernant la Recette UAT de la fonctionnalité :
+{{FEATURE_NAME}}
+
+2. Rappel des critères d’acceptation typiques en UAT
+Avant d’entrer dans le détail des scénarios, voici les principaux critères d’acceptation que l’on évalue généralement lors d’une UAT :
+Fonctionnalités et exigences métier
+Conformité aux exigences fonctionnelles / Exhaustivité des fonctionnalités / Exactitude des règles métier / Respect des workflows
+Ergonomie et expérience utilisateur (UX)
+Utilisation intuitive, navigation claire / Interface cohérente et lisible / Accès rapide à l’essentiel / Respect de l’accessibilité
+Performances et temps de réponse
+Rapidité d’affichage ou de traitement / Stabilité sous charge / Absence de ralentissements anormaux
+Sécurité et confidentialité
+Respect des rôles et permissions / Protection des données sensibles (chiffrement, HTTPS, etc..) / Accès refusé aux utilisateurs non autorisés / Traçabilité des actions importantes (logs)
+Fiabilité et robustesse
+Gestion appropriée des erreurs et exceptions / Tolérance aux pannes / Intégrité des données
+Conformité réglementaire et légale
+Respect des législations applicables (RGPD, etc.) / Mentions légales et CGU/CGV à jour
+Documentation et support
+Guides et manuels utilisateurs à jour / Procédures de support définies
+Tests de régression et compatibilité
+Vérification de non régression / Compatibilité avec les navigateurs/supports prévus
+
+3. Périmètre de la recette UAT
+3.1 Description fonctionnelle 
+{{FEATURE_NAME}}
+{{GPT_DESCRIPTION}}
+
+Règles métier clés :
+{{GPT_REGLES}}
+
+4. Scénarios de validation UAT
+{{GPT_SCENARIOS}}
+
+5. Tableau de synthèse finale (OK / KO)
+{{GPT_TABLEAU}}
+
+6. Conclusion (GO / NO GO) et signature
+Après validation des scénarios de test, concluez clairement par un ‘Go’ ou un ‘No Go’, en justifiant la décision au regard des résultats obtenus.
+{{GPT_CONCLUSION}}
+
+
+Nom :
+Date : 
+Signature :
+

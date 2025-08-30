@@ -1,0 +1,81 @@
+// src/services/docModes/uatBuilder.ts
+
+import { UatDocStructure, UatScenario, SourceData } from "./docTypes";
+
+/**
+ * buildUatStructure
+ * Produit une structure UAT minimaliste contenant uniquement
+ * la liste des scénarios issus des testCases ou stepsBruts.
+ * La mise en forme complète (introduction, validation finale, conclusion)
+ * sera ajoutée dans docGenerationService.ts.
+ */
+export function buildUatStructure(
+  sourceData: SourceData,
+  docDraft: string
+): UatDocStructure {
+  const scenarios: UatScenario[] = buildScenarios(sourceData, docDraft);
+  const docUat: UatDocStructure = {
+    type: "uat",
+    title: sourceData.title || "Guide UAT Minimal",
+    scenarios: scenarios
+    // Aucune introduction, finalValidation ni conclusion n'est ajoutée ici.
+  };
+  return docUat;
+}
+
+/**
+ * buildScenarios
+ * Convertit testCases ou stepsBruts en un tableau de scénarios UAT.
+ */
+function buildScenarios(sourceData: SourceData, docDraft: string): UatScenario[] {
+  const scenarios: UatScenario[] = [];
+
+  if (Array.isArray(sourceData.testCases) && sourceData.testCases.length > 0) {
+    let idx = 0;
+    for (const tc of sourceData.testCases) {
+      idx++;
+      scenarios.push({
+        id: `tc_${tc.id || idx}`,
+        title: tc.title || `Scénario #${idx}`,
+        steps: parseSteps(tc.steps),
+        additionalContent: docDraft
+      });
+    }
+  } else if (Array.isArray(sourceData.stepsBruts) && sourceData.stepsBruts.length > 0) {
+    let idx = 0;
+    for (const sc of sourceData.stepsBruts) {
+      idx++;
+      scenarios.push({
+        id: `scenario_${idx}`,
+        title: sc.title || `Scénario #${idx}`,
+        steps: parseSteps(sc.steps),
+        additionalContent: docDraft
+      });
+    }
+  } else {
+    // Fallback : un scénario unique minimal
+    scenarios.push({
+      id: "unique",
+      title: "Scénario Unique",
+      steps: [
+        { action: "Étape 1", expected: "Résultat 1" },
+        { action: "Étape 2", expected: "Résultat 2" }
+      ],
+      additionalContent: docDraft
+    });
+  }
+
+  return scenarios;
+}
+
+/**
+ * parseSteps
+ * Transforme un tableau brut de steps en un tableau d'objets { action, expected }.
+ */
+function parseSteps(rawSteps?: any[]): Array<{ action: string; expected?: string }> {
+  if (!rawSteps || !Array.isArray(rawSteps)) return [];
+  return rawSteps.map((step: any, i: number) => ({
+    action: step.action || `Action #${i + 1}`,
+    expected: step.expected || ""
+  }));
+}

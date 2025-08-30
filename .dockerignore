@@ -1,0 +1,7 @@
+# .dockerignore (doc-gen-service)
+
+node_modules
+.git
+npm-debug.log
+Dockerfile
+dist

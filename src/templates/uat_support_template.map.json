@@ -1,0 +1,30 @@
+Guide UAT - {{FEATURE_NAME}}
+
+
+## 1. Description
+{{GPT_DESCRIPTION}}
+
+
+## 2. Règles métier clés
+{{GPT_REGLES}}
+
+
+## 3. Couverture de la fonctionnalité
+### 3.1 Par critère d’acceptance
+{{COVERAGE_BY_AC}}
+
+
+### 3.2 Par type de test UAT (liste exhaustive)
+{{COVERAGE_BY_UAT_TYPES}}
+
+
+## 4. Plan de tests UAT (T1..Tn)
+{{TEST_PLAN}}
+
+
+## 5. Tableau de synthèse (GO / NO GO)
+{{GPT_TABLEAU}}
+
+
+## 6. Conclusion
+{{GPT_CONCLUSION}}

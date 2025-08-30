@@ -1,0 +1,14 @@
+1. Objectif du guide pédagogique
+Ce document a pour objectif de présenter aux apprenants un ensemble de notions pour le module suivant :
+« {{FEATURE_NAME}} »
+
+2. Points clés à maîtriser
+{{GPT_REGLES}}
+
+3. Module de formation détaillé
+{{GPT_SCENARIOS}}
+
+4. Conclusion de la formation
+{{GPT_TABLEAU}}
+
+Merci de votre attention.

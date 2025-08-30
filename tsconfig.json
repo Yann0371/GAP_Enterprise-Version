@@ -1,0 +1,69 @@
+{
+  "compilerOptions": {
+    // Cible ECMAScript (ex: ES2020 si Node 14+ ou 16+)
+    "target": "ES2020",
+
+    // Module loader commun : commonjs (classique pour Node)
+    "module": "commonjs",
+
+    // Sortie des JS compilés
+    "outDir": "dist",
+
+    // Dossier source
+    "rootDir": "src",
+
+    // Contrôles stricts de types
+    "strict": true,
+    "strictNullChecks": true,
+    "strictPropertyInitialization": true,
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "alwaysStrict": true,
+
+    // Pour import/export d'ESM
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    // Permet de résoudre les fichiers JSON importés
+    "resolveJsonModule": true,
+
+    // Active la génération des déclarations .d.ts et des sourcemaps
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+
+    // Désactive la vérification des déclarations de librairies externes
+    "skipLibCheck": true,
+
+    // Force la cohérence de casse dans les imports
+    "forceConsistentCasingInFileNames": true,
+
+    // Dossiers où TypeScript cherchera les déclarations de types
+    "typeRoots": [
+      "./node_modules/@types",
+      "./src/types"
+    ],
+
+    // Configuration de "baseUrl" / "paths" :
+    // ça te permet d'aliaser des dossiers internes.
+    "baseUrl": "./src",
+    "paths": {
+      "config/*": ["config/*"],
+      "routes/*": ["routes/*"],
+      "services/*": ["services/*"],
+      "utils/*": ["utils/*"]
+    }
+  },
+
+  // On inclut tous les *.ts et les *.d.ts dans src/
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.d.ts"
+  ],
+
+  // On exclut node_modules et dist (classique)
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
